@@ -1,0 +1,519 @@
+[
+ {
+  "id": "page_01",
+  "name": "Atasan 1",
+  "category": "TOPS",
+  "src": "assets/TOPS/page_01.png",
+  "page": 1,
+  "sprite": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "page_11",
+  "name": "Atasan 2",
+  "category": "TOPS",
+  "src": "assets/TOPS/page_11.png",
+  "page": 11,
+  "sprite": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "page_14",
+  "name": "Atasan 3",
+  "category": "TOPS",
+  "src": "assets/TOPS/page_14.png",
+  "page": 14,
+  "sprite": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "page_19",
+  "name": "Atasan 4",
+  "category": "TOPS",
+  "src": "assets/TOPS/page_19.png",
+  "page": 19,
+  "sprite": [
+   3,
+   0
+  ]
+ },
+ {
+  "id": "page_23",
+  "name": "Atasan 5",
+  "category": "TOPS",
+  "src": "assets/TOPS/page_23.png",
+  "page": 23,
+  "sprite": [
+   4,
+   0
+  ]
+ },
+ {
+  "id": "page_26",
+  "name": "Atasan 6",
+  "category": "TOPS",
+  "src": "assets/TOPS/page_26.png",
+  "page": 26,
+  "sprite": [
+   5,
+   0
+  ]
+ },
+ {
+  "id": "page_36",
+  "name": "Atasan 7",
+  "category": "TOPS",
+  "src": "assets/TOPS/page_36.png",
+  "page": 36,
+  "sprite": [
+   6,
+   0
+  ]
+ },
+ {
+  "id": "page_37",
+  "name": "Atasan 8",
+  "category": "TOPS",
+  "src": "assets/TOPS/page_37.png",
+  "page": 37,
+  "sprite": [
+   7,
+   0
+  ]
+ },
+ {
+  "id": "page_38",
+  "name": "Atasan 9",
+  "category": "TOPS",
+  "src": "assets/TOPS/page_38.png",
+  "page": 38,
+  "sprite": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "page_39",
+  "name": "Atasan 10",
+  "category": "TOPS",
+  "src": "assets/TOPS/page_39.png",
+  "page": 39,
+  "sprite": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "page_40",
+  "name": "Atasan 11",
+  "category": "TOPS",
+  "src": "assets/TOPS/page_40.png",
+  "page": 40,
+  "sprite": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "page_05",
+  "name": "Celana 1",
+  "category": "PANTS",
+  "src": "assets/PANTS/page_05.png",
+  "page": 5,
+  "sprite": [
+   3,
+   1
+  ]
+ },
+ {
+  "id": "page_09",
+  "name": "Celana 2",
+  "category": "PANTS",
+  "src": "assets/PANTS/page_09.png",
+  "page": 9,
+  "sprite": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "page_22",
+  "name": "Celana 3",
+  "category": "PANTS",
+  "src": "assets/PANTS/page_22.png",
+  "page": 22,
+  "sprite": [
+   5,
+   1
+  ]
+ },
+ {
+  "id": "page_49",
+  "name": "Celana 4",
+  "category": "PANTS",
+  "src": "assets/PANTS/page_49.png",
+  "page": 49,
+  "sprite": [
+   6,
+   1
+  ]
+ },
+ {
+  "id": "page_02",
+  "name": "Rok 1",
+  "category": "SKIRTS",
+  "src": "assets/SKIRTS/page_02.png",
+  "page": 2,
+  "sprite": [
+   7,
+   1
+  ]
+ },
+ {
+  "id": "page_10",
+  "name": "Rok 2",
+  "category": "SKIRTS",
+  "src": "assets/SKIRTS/page_10.png",
+  "page": 10,
+  "sprite": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "page_24",
+  "name": "Rok 3",
+  "category": "SKIRTS",
+  "src": "assets/SKIRTS/page_24.png",
+  "page": 24,
+  "sprite": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "page_35",
+  "name": "Rok 4",
+  "category": "SKIRTS",
+  "src": "assets/SKIRTS/page_35.png",
+  "page": 35,
+  "sprite": [
+   2,
+   2
+  ]
+ },
+ {
+  "id": "page_31",
+  "name": "Dress 1",
+  "category": "DRESSES",
+  "src": "assets/DRESSES/page_31.png",
+  "page": 31,
+  "sprite": [
+   3,
+   2
+  ]
+ },
+ {
+  "id": "page_43",
+  "name": "Dress 2",
+  "category": "DRESSES",
+  "src": "assets/DRESSES/page_43.png",
+  "page": 43,
+  "sprite": [
+   4,
+   2
+  ]
+ },
+ {
+  "id": "page_12",
+  "name": "Hiasan lengan 1",
+  "category": "SLEEVE_DECORATIONS",
+  "src": "assets/SLEEVE_DECORATIONS/page_12.png",
+  "page": 12,
+  "sprite": [
+   5,
+   2
+  ]
+ },
+ {
+  "id": "page_13",
+  "name": "Hiasan lengan 2",
+  "category": "SLEEVE_DECORATIONS",
+  "src": "assets/SLEEVE_DECORATIONS/page_13.png",
+  "page": 13,
+  "sprite": [
+   6,
+   2
+  ]
+ },
+ {
+  "id": "page_25",
+  "name": "Hiasan lengan 3",
+  "category": "SLEEVE_DECORATIONS",
+  "src": "assets/SLEEVE_DECORATIONS/page_25.png",
+  "page": 25,
+  "sprite": [
+   7,
+   2
+  ]
+ },
+ {
+  "id": "page_28",
+  "name": "Hiasan lengan 4",
+  "category": "SLEEVE_DECORATIONS",
+  "src": "assets/SLEEVE_DECORATIONS/page_28.png",
+  "page": 28,
+  "sprite": [
+   0,
+   3
+  ]
+ },
+ {
+  "id": "page_33",
+  "name": "Hiasan lengan 5",
+  "category": "SLEEVE_DECORATIONS",
+  "src": "assets/SLEEVE_DECORATIONS/page_33.png",
+  "page": 33,
+  "sprite": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "page_41",
+  "name": "Hiasan lengan 6",
+  "category": "SLEEVE_DECORATIONS",
+  "src": "assets/SLEEVE_DECORATIONS/page_41.png",
+  "page": 41,
+  "sprite": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "page_44",
+  "name": "Hiasan lengan 7",
+  "category": "SLEEVE_DECORATIONS",
+  "src": "assets/SLEEVE_DECORATIONS/page_44.png",
+  "page": 44,
+  "sprite": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "page_03",
+  "name": "Sepatu 1",
+  "category": "SHOES",
+  "src": "assets/SHOES/page_03.png",
+  "page": 3,
+  "sprite": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "page_04",
+  "name": "Sepatu 2",
+  "category": "SHOES",
+  "src": "assets/SHOES/page_04.png",
+  "page": 4,
+  "sprite": [
+   5,
+   3
+  ]
+ },
+ {
+  "id": "page_07",
+  "name": "Sepatu 3",
+  "category": "SHOES",
+  "src": "assets/SHOES/page_07.png",
+  "page": 7,
+  "sprite": [
+   6,
+   3
+  ]
+ },
+ {
+  "id": "page_08",
+  "name": "Sepatu 4",
+  "category": "SHOES",
+  "src": "assets/SHOES/page_08.png",
+  "page": 8,
+  "sprite": [
+   7,
+   3
+  ]
+ },
+ {
+  "id": "page_20",
+  "name": "Sepatu 5",
+  "category": "SHOES",
+  "src": "assets/SHOES/page_20.png",
+  "page": 20,
+  "sprite": [
+   0,
+   4
+  ]
+ },
+ {
+  "id": "page_21",
+  "name": "Sepatu 6",
+  "category": "SHOES",
+  "src": "assets/SHOES/page_21.png",
+  "page": 21,
+  "sprite": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "page_32",
+  "name": "Sepatu 7",
+  "category": "SHOES",
+  "src": "assets/SHOES/page_32.png",
+  "page": 32,
+  "sprite": [
+   2,
+   4
+  ]
+ },
+ {
+  "id": "page_42",
+  "name": "Sepatu 8",
+  "category": "SHOES",
+  "src": "assets/SHOES/page_42.png",
+  "page": 42,
+  "sprite": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "page_45",
+  "name": "Sepatu 9",
+  "category": "SHOES",
+  "src": "assets/SHOES/page_45.png",
+  "page": 45,
+  "sprite": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "page_15",
+  "name": "Aksesori 1",
+  "category": "HAIR_ACCESSORIES",
+  "src": "assets/HAIR_ACCESSORIES/page_15.png",
+  "page": 15,
+  "sprite": [
+   5,
+   4
+  ]
+ },
+ {
+  "id": "page_30",
+  "name": "Aksesori 2",
+  "category": "HAIR_ACCESSORIES",
+  "src": "assets/HAIR_ACCESSORIES/page_30.png",
+  "page": 30,
+  "sprite": [
+   6,
+   4
+  ]
+ },
+ {
+  "id": "page_34",
+  "name": "Aksesori 3",
+  "category": "HAIR_ACCESSORIES",
+  "src": "assets/HAIR_ACCESSORIES/page_34.png",
+  "page": 34,
+  "sprite": [
+   7,
+   4
+  ]
+ },
+ {
+  "id": "page_46",
+  "name": "Aksesori 4",
+  "category": "HAIR_ACCESSORIES",
+  "src": "assets/HAIR_ACCESSORIES/page_46.png",
+  "page": 46,
+  "sprite": [
+   0,
+   5
+  ]
+ },
+ {
+  "id": "page_47",
+  "name": "Aksesori 5",
+  "category": "HAIR_ACCESSORIES",
+  "src": "assets/HAIR_ACCESSORIES/page_47.png",
+  "page": 47,
+  "sprite": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "page_06",
+  "name": "Kacamata 1",
+  "category": "GLASSES",
+  "src": "assets/GLASSES/page_06.png",
+  "page": 6,
+  "sprite": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "page_18",
+  "name": "Kacamata 2",
+  "category": "GLASSES",
+  "src": "assets/GLASSES/page_18.png",
+  "page": 18,
+  "sprite": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "page_29",
+  "name": "Kacamata 3",
+  "category": "GLASSES",
+  "src": "assets/GLASSES/page_29.png",
+  "page": 29,
+  "sprite": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "page_16",
+  "name": "Kalung 1",
+  "category": "NECKLACES",
+  "src": "assets/NECKLACES/page_16.png",
+  "page": 16,
+  "sprite": [
+   5,
+   5
+  ]
+ },
+ {
+  "id": "page_27",
+  "name": "Kalung 2",
+  "category": "NECKLACES",
+  "src": "assets/NECKLACES/page_27.png",
+  "page": 27,
+  "sprite": [
+   6,
+   5
+  ]
+ }
+]
